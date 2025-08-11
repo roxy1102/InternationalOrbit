@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-image: url(../images/Earth\ from\ Space\ Showing\ Global\ Connectivity.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-bottom: 20px;
+}
+
+#city-select {
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 12px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+  background-color: pink;
+  border: none;
+  border-radius: 5px;
+}
+
+#forecast-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.weather-day {
+  background: white;
+  color: black;
+  border-radius: 5px;
+  padding: 15px;
+  width: 130px;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.weather-day h4 {
+  margin-top: 0;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #777;
+  text-align: center;
+}
